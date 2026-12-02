@@ -2,6 +2,12 @@
 
 ## 1.1.0 · 2026-12-01
 
+### Publicación
+
+- Vista pública en GitHub Pages: <https://perdro5536g-a11y.github.io/penal-studio-pro/>
+- Despliegue automático desde `main` con GitHub Actions; `dev` queda para integración.
+- `vercel.json` incluido para importar el repositorio en Vercel sin configuración adicional.
+
 ### Audio
 
 - Los 11 MP3 originales salen del HTML y pasan a `audio/` (4,2 MB fuera de la página).
