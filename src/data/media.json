@@ -1,0 +1,272 @@
+[
+  {
+    "id": "01",
+    "title": "Cómo responder al tribunal",
+    "sub": "Método de examen oral",
+    "group": -1,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "Hoy vamos a practicar una respuesta jurídica, no una definición memorizada. Si el docente dice: «Explique el delito», comienza identificando el artículo y la denominación. Después, menciona el bien jurídico."
+      ],
+      ["Estudiante", "¿Qué hago después de identificar el artículo?"],
+      [
+        "Profesor",
+        "Describe el elemento objetivo: qué exige la norma. Distingue el elemento subjetivo, por ejemplo, dolo o culpa. Identifica si el delito requiere una consecuencia para consumarse, o si basta la conducta. Si existe un sujeto activo especial, dilo expresamente. Cierra con el marco penal que hayas verificado."
+      ],
+      [
+        "Estudiante",
+        "¿Y si el docente me pregunta la diferencia entre dos delitos?"
+      ],
+      [
+        "Profesor",
+        "No repitas dos definiciones enteras. Encuentra el elemento diferenciador. Por ejemplo, calumnia e injuria: la primera exige una imputación delictiva falsa, mientras que la segunda afecta directamente la dignidad o el decoro. Ahora intenta responder sin mirar. Tienes un minuto. Identifica el artículo, el bien jurídico y la diferencia. Después comprueba tu respuesta."
+      ],
+      [
+        "Estudiante",
+        "Entonces, primero comprendo, después hablo y finalmente corrijo."
+      ],
+      [
+        "Profesor",
+        "Exactamente. La práctica oral debe ser activa. Cuando no recuerdes una sanción, no inventes. Consulta el texto vigente y vuelve a intentarlo."
+      ]
+    ],
+    "duration": 94,
+    "audioFile": "01.mp3"
+  },
+  {
+    "id": "02",
+    "title": "Vida e integridad",
+    "sub": "Arts. 251–281 Nonies",
+    "group": 0,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "En este bloque distingue la vida, la integridad y la dignidad. El artículo doscientos cincuenta y uno regula el homicidio, un delito doloso de resultado. Su marco básico en la recopilación consultada es de diez a veinte años. El asesinato y el feminicidio exigen circunstancias específicas de sus respectivos tipos."
+      ],
+      [
+        "Estudiante",
+        "¿Por qué no son equivalentes el homicidio doloso y el culposo?"
+      ],
+      [
+        "Profesor",
+        "Porque el elemento subjetivo es diferente. En la culpa se infringe el deber de cuidado. En el dolo se conocen y quieren los elementos del tipo, según las reglas generales. También diferencia la lesión seguida de muerte, donde la doctrina analiza un resultado ulterior no querido pero previsible."
+      ],
+      ["Estudiante", "¿Qué pasa con las lesiones?"],
+      [
+        "Profesor",
+        "El artículo doscientos setenta y uno distingue las graves de las leves; el doscientos setenta establece consecuencias especialmente graves. Los días de incapacidad ayudan, pero no sustituyen las consecuencias legales. En los artículos de abandono y auxilio es importante identificar el deber de actuar. Finalmente, racismo y discriminación protegen la igualdad y la dignidad. No confundas las razones específicas de cada tipo."
+      ],
+      [
+        "Estudiante",
+        "Puedo organizarlo por bien jurídico, elemento subjetivo y clasificación."
+      ],
+      [
+        "Profesor",
+        "Ahora practica tres preguntas: diferencia dolo y culpa; explica la clasificación de lesiones sin reducirla a días; y distingue racismo de discriminación. Consulta las penas y reformas antes de memorizarlas."
+      ]
+    ],
+    "duration": 108,
+    "audioFile": "02.mp3"
+  },
+  {
+    "id": "03",
+    "title": "Honor: tres figuras clave",
+    "sub": "Arts. 282–290",
+    "group": 1,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "El honor comprende la reputación y la dignidad personal. El artículo doscientos ochenta y dos regula la difamación. El doscientos ochenta y tres, la calumnia. El doscientos ochenta y siete, la injuria."
+      ],
+      ["Estudiante", "¿Cómo los distingo en una respuesta oral?"],
+      [
+        "Profesor",
+        "La difamación exige las características de publicidad, tendencia y reiteración previstas por la norma. La calumnia consiste en imputar falsamente un delito. La injuria consiste en una ofensa directa contra la dignidad o el decoro. No basta llamar a los tres una ofensa."
+      ],
+      ["Estudiante", "¿Y los artículos intermedios?"],
+      [
+        "Profesor",
+        "La ofensa a la memoria de difuntos y la propalación remiten a figuras relacionadas. La excepción de verdad, la interdicción de la prueba, la retractación y las ofensas recíprocas contienen reglas especiales. No todos son delitos autónomos."
+      ],
+      [
+        "Estudiante",
+        "Entonces, si me preguntan el artículo doscientos ochenta y seis, no debo presentarlo como un delito independiente."
+      ],
+      [
+        "Profesor",
+        "Correcto. Explica la función de la disposición, sus condiciones y su consecuencia jurídica. Repasa también si la prueba de verdad procede en el supuesto concreto. Practica en voz alta: ¿qué elemento exige la calumnia que no exige necesariamente la injuria?"
+      ]
+    ],
+    "duration": 88,
+    "audioFile": "03.mp3"
+  },
+  {
+    "id": "04",
+    "title": "Libertad, intimidad y trabajo",
+    "sub": "Arts. 291–307",
+    "group": 2,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "Este título reúne varias manifestaciones de la libertad. Los primeros artículos se relacionan con la libertad individual. La privación de libertad es un ejemplo de delito permanente: la situación antijurídica se prolonga en el tiempo."
+      ],
+      ["Estudiante", "¿Amenazas y coacción son lo mismo?"],
+      [
+        "Profesor",
+        "No. La amenaza implica intimidación; la coacción implica imponer una conducta en los términos del tipo. El artículo doscientos noventa y tres corresponde a amenazas, y el doscientos noventa y cuatro a coacción."
+      ],
+      ["Estudiante", "¿Cómo explico el allanamiento?"],
+      [
+        "Profesor",
+        "El artículo doscientos noventa y ocho protege la inviolabilidad del domicilio. El doscientos noventa y nueve contiene la figura especial por funcionario público. Debes explicar la calidad del autor y el abuso de funciones o incumplimiento de requisitos legales. Después vienen las disposiciones sobre correspondencia y secretos. El artículo trescientos dos se refiere al secreto profesional."
+      ],
+      ["Estudiante", "¿Qué debo recordar del último capítulo?"],
+      [
+        "Profesor",
+        "La libertad de trabajo. Diferencia el atentado contra esa libertad, el monopolio de trabajo y las figuras de coacción laboral. Identifica cuándo la condición del funcionario, trabajador o empleador resulta relevante. Repregunta: ¿por qué un delito especial exige más que la simple realización de una conducta?"
+      ]
+    ],
+    "duration": 95,
+    "audioFile": "04.mp3"
+  },
+  {
+    "id": "05",
+    "title": "Libertad sexual y protección reforzada",
+    "sub": "Arts. 308–325",
+    "group": 3,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "Estudia este bloque desde la libertad, la dignidad, la integridad y la protección reforzada de niñas, niños y adolescentes. El objetivo académico es distinguir los requisitos jurídicos, sin entrar en detalles de conductas."
+      ],
+      ["Estudiante", "¿Qué criterio uso para ordenar las figuras?"],
+      [
+        "Profesor",
+        "Identifica el consentimiento jurídicamente válido, la edad cuando la norma la exige, las circunstancias del tipo y la posición de poder o dependencia cuando corresponda. Los artículos trescientos ocho, trescientos ocho bis, trescientos nueve y trescientos doce contienen figuras diferentes. No son intercambiables."
+      ],
+      ["Estudiante", "¿Qué pasa con las reformas?"],
+      [
+        "Profesor",
+        "El material de estudio identifica disposiciones derogadas y reformas vinculadas a la protección en entornos digitales. No memorices una disposición histórica como vigente. Contrasta las leyes trescientos cuarenta y ocho y mil seiscientos treinta y seis con tu material de clase. Distingue también la protección frente a la explotación sexual de los delitos contra la libertad sexual."
+      ],
+      ["Estudiante", "¿Qué respondería si me preguntan el bien jurídico?"],
+      [
+        "Profesor",
+        "Explica la libertad y la integridad sexual, y añade la protección reforzada de menores cuando sea pertinente. En una respuesta jurídica basta exponer los elementos legales de forma respetuosa. Comprueba el artículo, las circunstancias y la sanción vigente antes del examen."
+      ]
+    ],
+    "duration": 99,
+    "audioFile": "05.mp3"
+  },
+  {
+    "id": "06",
+    "title": "Patrimonio: el razonamiento de la estafa",
+    "sub": "Arts. 326–344",
+    "group": 4,
+    "type": "podcast",
+    "lines": [
+      [
+        "Profesor",
+        "El último bloque protege la propiedad y el patrimonio. El artículo trescientos veintiséis regula el hurto; el trescientos treinta y uno, el robo; el trescientos treinta y dos, el robo agravado. Sus diferencias radican en los elementos típicos y las circunstancias calificantes."
+      ],
+      ["Estudiante", "¿Y cómo debo explicar la estafa?"],
+      [
+        "Profesor",
+        "En el artículo trescientos treinta y cinco identifica cuatro elementos objetivos conectados: engaño, error, disposición patrimonial y perjuicio. Añade la finalidad de beneficio económico indebido. La pena de referencia contrastada es de uno a cinco años y multa de sesenta a doscientos días."
+      ],
+      ["Estudiante", "¿Cualquier deuda impagada es estafa?"],
+      [
+        "Profesor",
+        "No. Un incumplimiento civil no acredita por sí solo todos los elementos penales. El estelionato, artículo trescientos treinta y siete, tiene elementos particulares vinculados con la disposición fraudulenta de determinados bienes."
+      ],
+      ["Estudiante", "¿Cómo distingo los últimos dos artículos?"],
+      [
+        "Profesor",
+        "El trescientos cuarenta y tres, quiebra, se relaciona con el comerciante y la declaración de quiebra fraudulenta; el trescientos cuarenta y cuatro, alzamiento de bienes o falencia civil, se refiere a la persona no comerciante y los requisitos de esa figura. Ahora responde sin leer: enumera los elementos de la estafa y explica por qué no basta un contrato incumplido."
+      ]
+    ],
+    "duration": 97,
+    "audioFile": "06.mp3"
+  },
+  {
+    "id": "07",
+    "title": "Exposición · Vida e integridad",
+    "sub": "Modelo oral",
+    "group": 0,
+    "type": "talk",
+    "lines": [
+      [
+        "Estudiante",
+        "Doctor, este título protege principalmente la vida humana, la integridad y la dignidad. El artículo doscientos cincuenta y uno establece el tipo básico de homicidio doloso y de resultado. Los artículos doscientos cincuenta y dos y doscientos cincuenta y dos bis contienen tipos con circunstancias específicas. Doctrinalmente, debo diferenciar el dolo de la culpa y de la preterintención. En materia de lesiones, el artículo doscientos setenta contempla consecuencias especialmente graves, mientras que el doscientos setenta y uno diferencia las graves y leves. Los delitos de abandono y auxilio requieren examinar el deber de protección o asistencia. Las figuras de racismo y discriminación tutelan la dignidad y la igualdad. Por tanto, la clasificación depende de los elementos concretos de cada norma y no solo del resultado."
+      ]
+    ],
+    "duration": 60,
+    "audioFile": "07.mp3"
+  },
+  {
+    "id": "08",
+    "title": "Exposición · Honor",
+    "sub": "Modelo oral",
+    "group": 1,
+    "type": "talk",
+    "lines": [
+      [
+        "Estudiante",
+        "Doctor, los delitos contra el honor tutelan la dignidad y la reputación personal. El artículo doscientos ochenta y dos regula la difamación, que exige las condiciones de divulgación previstas por el tipo. La calumnia, artículo doscientos ochenta y tres, consiste en la falsa imputación de un delito. La injuria, artículo doscientos ochenta y siete, afecta directamente la dignidad o el decoro. Doctrinalmente son figuras que deben distinguirse por su conducta típica. Las disposiciones sobre excepción de verdad, retractación y ofensas recíprocas complementan el régimen de punibilidad. En consecuencia, para aplicar correctamente un artículo debo identificar la conducta, el elemento subjetivo y las reglas especiales pertinentes."
+      ]
+    ],
+    "duration": 54,
+    "audioFile": "08.mp3"
+  },
+  {
+    "id": "09",
+    "title": "Exposición · Libertad",
+    "sub": "Modelo oral",
+    "group": 2,
+    "type": "talk",
+    "lines": [
+      [
+        "Estudiante",
+        "Doctor, los artículos doscientos noventa y uno a trescientos siete protegen distintas manifestaciones de la libertad. La privación de libertad, artículo doscientos noventa y dos, es un delito permanente. Las amenazas, artículo doscientos noventa y tres, se distinguen de la coacción del doscientos noventa y cuatro por la imposición de una conducta que caracteriza a esta última. El allanamiento protege la inviolabilidad domiciliaria y su modalidad por funcionario público exige una calidad especial del autor. El secreto profesional protege información conocida por razón de una actividad profesional. Finalmente, las disposiciones sobre trabajo protegen su ejercicio lícito. La correcta subsunción exige identificar el bien jurídico y el elemento que distingue cada figura."
+      ]
+    ],
+    "duration": 56,
+    "audioFile": "09.mp3"
+  },
+  {
+    "id": "10",
+    "title": "Exposición · Libertad sexual",
+    "sub": "Modelo oral",
+    "group": 3,
+    "type": "talk",
+    "lines": [
+      [
+        "Estudiante",
+        "Doctor, este título protege la libertad, la integridad y la dignidad sexual. La protección se refuerza cuando se trata de niñas, niños o adolescentes. Los artículos trescientos ocho y siguientes contienen tipos con requisitos propios. Para diferenciarlos jurídicamente corresponde analizar el consentimiento válido, la edad exigida por la norma y las circunstancias particulares de cada figura. En el acoso sexual, por ejemplo, resulta relevante la posición de poder prevista legalmente. Es necesario distinguir los delitos autónomos de las reglas de agravación y de las disposiciones derogadas. Las reformas de protección en entornos digitales deben contrastarse con el texto legal vigente. Por ello, el análisis no puede basarse únicamente en el nombre del delito."
+      ]
+    ],
+    "duration": 56,
+    "audioFile": "10.mp3"
+  },
+  {
+    "id": "11",
+    "title": "Exposición · Propiedad",
+    "sub": "Modelo oral",
+    "group": 4,
+    "type": "talk",
+    "lines": [
+      [
+        "Estudiante",
+        "Doctor, los delitos contra la propiedad tutelan intereses patrimoniales. El hurto se encuentra regulado en el artículo trescientos veintiséis; el robo, en el trescientos treinta y uno; y su modalidad agravada, en el trescientos treinta y dos. La estafa, artículo trescientos treinta y cinco, es un delito doloso de resultado patrimonial. Exige engaño, error, disposición y perjuicio, vinculados causalmente, además de la finalidad de beneficio indebido. Su pena de referencia es de uno a cinco años y multa de sesenta a doscientos días. El incumplimiento contractual por sí solo no equivale a estafa. Finalmente, la quiebra y el alzamiento de bienes se diferencian por la condición del sujeto activo y los elementos propios de cada disposición."
+      ]
+    ],
+    "duration": 54,
+    "audioFile": "11.mp3"
+  }
+]

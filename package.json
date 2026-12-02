@@ -1,0 +1,27 @@
+{
+  "name": "penal-studio-pro",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Penal · Studio Pro — estudio de Derecho Penal II (UAGRM) con podcasts, repaso espaciado y práctica oral.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "python3 -m http.server 4173 -d public",
+    "format": "prettier --write src/app.js src/enhance.js src/style.css src/data/*.json scripts/*.mjs src/static/*.js src/static/*.webmanifest",
+    "audio:build": "python3 scripts/generate_extended.py --script",
+    "audio:render": "python3 scripts/generate_extended.py --render",
+    "audio": "python3 scripts/generate_extended.py"
+  },
+  "keywords": [
+    "derecho-penal",
+    "uagrm",
+    "estudio",
+    "pwa",
+    "podcast"
+  ],
+  "author": "Pedro",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

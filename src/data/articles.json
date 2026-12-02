@@ -1,0 +1,1885 @@
+[
+  {
+    "id": "251",
+    "title": "Homicidio",
+    "concept": "Causar dolosamente la muerte de otra persona. Tipo básico de resultado.",
+    "penalty": "10–20 años; víctima menor de edad: 14–25 años.",
+    "group": 0,
+    "extra": [
+      "Muerte de otra persona y nexo causal atribuible al autor.",
+      "Dolo de matar.",
+      "Común, de resultado, tipo básico.",
+      "¿Qué diferencia al homicidio del homicidio culposo?",
+      "El dolo frente a la infracción del deber de cuidado."
+    ],
+    "verified": true,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-251/"
+  },
+  {
+    "id": "252",
+    "title": "Asesinato",
+    "concept": "Homicidio con una circunstancia calificante legal. Tipo agravado de resultado.",
+    "penalty": "30 años sin indulto.",
+    "group": 0,
+    "extra": [
+      "Resultado mortal y concurrencia de una calificante legal.",
+      "Dolo y conocimiento de la circunstancia calificante.",
+      "Tipo calificado, de resultado.",
+      "¿Basta la muerte para que exista asesinato?",
+      "No; debe acreditarse una circunstancia calificante del artículo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "252 Bis",
+    "title": "Feminicidio",
+    "concept": "Muerte de una mujer en alguna de las circunstancias de género previstas legalmente.",
+    "penalty": "30 años sin indulto.",
+    "group": 0,
+    "extra": [
+      "Muerte de una mujer y concurrencia de alguna circunstancia legal del tipo.",
+      "Dolo y conocimiento de los elementos típicos.",
+      "Tipo calificado por circunstancias legales; delito de resultado.",
+      "¿Toda muerte de una mujer es feminicidio?",
+      "No; se requiere una circunstancia legal del artículo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "253",
+    "title": "Parricidio",
+    "concept": "Homicidio de un ascendiente en línea recta con conocimiento del parentesco.",
+    "penalty": "30 años sin derecho a indulto.",
+    "group": 0,
+    "extra": [
+      "Muerte de un ascendiente en línea recta y parentesco conocido.",
+      "Dolo y conocimiento del parentesco.",
+      "Especial por vínculo familiar; de resultado.",
+      "¿Incluye a los descendientes?",
+      "No: el texto boliviano exige ascendientes en línea recta."
+    ],
+    "verified": true,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-253/"
+  },
+  {
+    "id": "254",
+    "title": "Homicidio por emoción violenta",
+    "concept": "Estado emocional excusable según la ley. Tipo privilegiado; no aplicable al feminicidio.",
+    "penalty": "2–8 años.",
+    "group": 0,
+    "extra": [
+      "Resultado mortal y emoción violenta jurídicamente excusable.",
+      "Dolo; estado emocional exigido por el tipo.",
+      "Tipo privilegiado, de resultado.",
+      "¿Se aplica al feminicidio?",
+      "No, el artículo lo excluye expresamente."
+    ],
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "255",
+    "title": "Homicidio en prácticas deportivas",
+    "concept": "Resultado lesivo o mortal por infracción evidente de reglas deportivas. Sujeto especial.",
+    "penalty": "6 meses–2 años en caso de muerte; revisar modalidad lesiva.",
+    "group": 0,
+    "extra": [
+      "Participación en deporte autorizado, infracción reglamentaria evidente y resultado típico.",
+      "Imputación del resultado; distinguir riesgo permitido y culpa.",
+      "Tipo especial por condición de deportista.",
+      "¿Todo resultado lesivo durante un deporte es delito?",
+      "No. El riesgo permitido y los requisitos de la norma deben examinarse."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "256",
+    "title": "Homicidio-suicidio",
+    "concept": "Repaso de ubicación normativa y bien jurídico, sin desarrollo de conductas.",
+    "penalty": "No evaluada en esta aplicación.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "257",
+    "title": "Homicidio piadoso",
+    "concept": "Tipo privilegiado por circunstancias médicas y motivos legalmente determinados.",
+    "penalty": "1–3 años; posibles atenuaciones.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "258",
+    "title": "Infanticidio",
+    "concept": "Tipo especial de protección de la vida de niñas y niños hasta los 12 años, con circunstancias legales.",
+    "penalty": "30 años sin indulto.",
+    "group": 0,
+    "extra": [
+      "Edad y circunstancias específicas del tipo, además del resultado.",
+      "Dolo.",
+      "Tipo calificado de protección de la niñez.",
+      "¿La edad basta para aplicar esta figura?",
+      "No; deben concurrir los requisitos adicionales de la norma."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "259",
+    "title": "Homicidio en riña o a consecuencia de agresión",
+    "concept": "Resultado mortal y autor no individualizado, en las condiciones de participación que exige la norma.",
+    "penalty": "1–6 años; otra modalidad: 1–4 años.",
+    "group": 0,
+    "extra": [
+      "Pluralidad de participantes, resultado y condiciones legales de atribución.",
+      "La responsabilidad debe individualizarse.",
+      "Tipo especial de atribución del resultado.",
+      "¿Se presume la culpabilidad de todos los presentes?",
+      "No; deben acreditarse los requisitos de participación y responsabilidad."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "260",
+    "title": "Homicidio culposo",
+    "concept": "Resultado mortal por infracción del deber de cuidado. No existe dolo homicida.",
+    "penalty": "6 meses–3 años; infracción profesional grave: 1–5 años.",
+    "group": 0,
+    "extra": [
+      "Resultado mortal, infracción del deber de cuidado y nexo de imputación.",
+      "Culpa, no dolo homicida.",
+      "Común, culposo y de resultado.",
+      "¿Todo resultado mortal accidental es delito?",
+      "No; debe acreditarse la infracción imputable del deber de cuidado."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "261",
+    "title": "Homicidio y lesiones en accidentes de tránsito",
+    "concept": "Resultado mortal o lesivo por hecho de tránsito imputable al autor.",
+    "penalty": "1–3 años; supuesto agravado: 1–5 años e inhabilitación.",
+    "group": 0,
+    "extra": [
+      "Hecho de tránsito motorizado, resultado típico y nexo de imputación.",
+      "Culpa en la modalidad básica.",
+      "Delito culposo de resultado.",
+      "¿Basta que haya un accidente?",
+      "No; debe existir imputación del resultado y los demás requisitos legales."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "262",
+    "title": "Omisión de socorro",
+    "concept": "Incumplimiento de deber de asistencia ante accidente de tránsito. Delito omisivo.",
+    "penalty": "1–4 años o 6 meses–2 años según sujeto; agravante legal.",
+    "group": 0,
+    "extra": [
+      "Deber de asistencia en un hecho de tránsito y omisión jurídicamente relevante.",
+      "Dolo de omitir el deber.",
+      "Omisivo; exige circunstancias particulares del sujeto.",
+      "¿Se confunde con el art. 281?",
+      "No; el 262 se vincula específicamente a hechos de tránsito."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "263",
+    "title": "Aborto",
+    "concept": "Interrupción del embarazo en supuestos penalizados; distinguir consentimiento y edad.",
+    "penalty": "2–6 años o 1–3 años según modalidad.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "264",
+    "title": "Aborto seguido de lesión o muerte",
+    "concept": "Tipo agravado por resultado. Distinguir consentimiento y consecuencia.",
+    "penalty": "Consultar las cuatro modalidades en el texto legal.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "265",
+    "title": "Aborto honoris causa",
+    "concept": "Tipo histórico privilegiado por el motivo previsto en la norma.",
+    "penalty": "6 meses–2 años; revisar agravación.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "266",
+    "title": "Aborto impune",
+    "concept": "Supuestos de no punibilidad. Considerar SCP 0206/2014 y requisitos que dejaron de aplicarse.",
+    "penalty": "No punible si concurren requisitos aplicables.",
+    "group": 0,
+    "extra": [
+      "Concurrencia de una causa legal de no punibilidad y requisitos aplicables.",
+      "No se analiza como delito autónomo.",
+      "Disposición de no punibilidad.",
+      "¿Se exige autorización judicial?",
+      "La SCP 0206/2014 eliminó esa exigencia."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "267",
+    "title": "Aborto preterintencional",
+    "concept": "Resultado no querido derivado de violencia, con conocimiento del embarazo.",
+    "penalty": "3 meses–3 años.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "267 Bis",
+    "title": "Aborto forzado",
+    "concept": "Protección de la integridad y autonomía de la mujer frente a interrupción forzada.",
+    "penalty": "4–8 años.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "268",
+    "title": "Aborto culposo",
+    "concept": "Resultado atribuible a infracción del deber de cuidado.",
+    "penalty": "Prestación de trabajo hasta 1 año.",
+    "group": 0,
+    "extra": [
+      "Resultado típico y vulneración del deber de cuidado.",
+      "Culpa.",
+      "Tipo culposo.",
+      "¿Es necesario dolo?",
+      "No, es una modalidad culposa."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "269",
+    "title": "Práctica habitual del aborto",
+    "concept": "Habitualidad de conductas ilícitas contempladas por la norma.",
+    "penalty": "1–6 años.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "270",
+    "title": "Lesiones gravísimas",
+    "concept": "Daño a la integridad o salud con alguna consecuencia grave tipificada, incluida incapacidad superior a 90 días.",
+    "penalty": "5–12 años; agravación legal.",
+    "group": 0,
+    "extra": [
+      "Daño físico o psicológico y alguna consecuencia gravísima legalmente enumerada.",
+      "Dolo, sin perjuicio de la figura culposa separada.",
+      "De resultado.",
+      "¿Se determina solo por días de incapacidad?",
+      "No; también existen consecuencias cualitativas previstas en el artículo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "270 Bis",
+    "title": "Lesiones gravísimas ocasionadas por animales",
+    "concept": "Responsabilidad del tenedor o custodio por el resultado tipificado. Contrastar Ley 700 y fuente oficial.",
+    "penalty": "Revisar Ley 700: 2–4 años; resultado mortal 5–10 años e inhabilitación según norma.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "271",
+    "title": "Lesiones graves y leves",
+    "concept": "Daño físico o psicológico: graves de 15 a 90 días; leves hasta 14 días, salvo supuesto gravísimo.",
+    "penalty": "Graves: 3–6 años. Leves: trabajos comunitarios de 1–3 años e instrucciones judiciales. Víctima menor de edad: agravación de dos tercios.",
+    "group": 0,
+    "extra": [
+      "Daño físico o psicológico, incapacidad legal y ausencia de consecuencias del art. 270.",
+      "Dolo.",
+      "De resultado; gravedad graduada.",
+      "¿Cuándo son graves y cuándo leves?",
+      "15–90 días: graves; hasta 14 días: leves, salvo supuestos del 270."
+    ],
+    "verified": true,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-271/"
+  },
+  {
+    "id": "271 Bis",
+    "title": "Esterilización forzada",
+    "concept": "Afectación no consentida de la capacidad reproductiva, conforme al tipo.",
+    "penalty": "5–12 años; agravantes.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "272",
+    "title": "Agravante",
+    "concept": "Regla de incremento para delitos expresamente indicados.",
+    "penalty": "Aumento de un tercio; revisar supuestos.",
+    "group": 0,
+    "extra": [
+      "Concurrencia de una circunstancia legal en alguno de los delitos a los que remite.",
+      "Se analiza junto al delito base.",
+      "Regla de agravación, no delito autónomo.",
+      "¿Se aplica a cualquier lesión?",
+      "No, solo a los tipos y circunstancias que indica la norma."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "272 Bis",
+    "title": "Violencia familiar o doméstica",
+    "concept": "Agresión en relaciones familiares o afectivas previstas por la norma; subsidiariedad.",
+    "penalty": "2–4 años, si no constituye otro delito.",
+    "group": 0,
+    "extra": [
+      "Agresión en alguno de los vínculos previstos y subsidiariedad frente a otro delito.",
+      "Dolo.",
+      "Tipo con relación especial entre sujetos; subsidiario.",
+      "¿Se necesita una relación jurídicamente prevista?",
+      "Sí; el vínculo previsto es elemento del tipo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "273",
+    "title": "Lesión seguida de muerte",
+    "concept": "Dolo inicial de lesionar y resultado mortal no querido pero previsible. Preterintención.",
+    "penalty": "1–4 años.",
+    "group": 0,
+    "extra": [
+      "Lesión dolosa, muerte no querida pero previsible y nexo causal.",
+      "Dolo inicial y resultado ulterior previsible.",
+      "Preterintencional, de resultado.",
+      "¿En qué se distingue del 260?",
+      "En el 273 hay dolo inicial de lesionar; en el 260 hay culpa."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "274",
+    "title": "Lesiones culposas",
+    "concept": "Daño corporal o a la salud por culpa.",
+    "penalty": "Multa hasta 240 días o trabajo hasta 1 año.",
+    "group": 0,
+    "extra": [
+      "Lesión y vulneración del deber objetivo de cuidado.",
+      "Culpa.",
+      "Culposo, de resultado.",
+      "¿Se requiere intención de lesionar?",
+      "No."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "275",
+    "title": "Autolesión",
+    "concept": "Repaso de ubicación normativa y bien jurídico, sin desarrollo de conductas.",
+    "penalty": "No evaluada en esta aplicación.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "276",
+    "title": "Causas de impunidad",
+    "concept": "Disposición derogada.",
+    "penalty": "Sin pena autónoma.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "277",
+    "title": "Contagio venéreo",
+    "concept": "Protección de la salud frente a exposición o transmisión tipificada.",
+    "penalty": "1 mes–1 año; si hay contagio, 1–3 años.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "277 Bis",
+    "title": "Alteración genética",
+    "concept": "Alteración genética humana con finalidad no terapéutica; distinguir dolo e imprudencia.",
+    "penalty": "2–4 años e inhabilitación; modalidad imprudente con inhabilitación.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "278",
+    "title": "Abandono de menores",
+    "concept": "Incumplimiento de protección de persona menor de la edad legal.",
+    "penalty": "3 meses–2 años; agravantes.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "279",
+    "title": "Abandono por causa de honor",
+    "concept": "Figura especial basada en la condición y motivo previstos por el artículo.",
+    "penalty": "1 mes–1 año; agravantes.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "280",
+    "title": "Abandono de personas incapaces",
+    "concept": "Incumplimiento de cuidado de persona que no puede valerse por sí misma.",
+    "penalty": "1 mes–2 años.",
+    "group": 0,
+    "extra": [
+      "Deber especial de cuidado y abandono de persona que no puede valerse por sí misma.",
+      "Dolo.",
+      "Especial por deber de cuidado.",
+      "¿Puede ser autor cualquiera sin deber de cuidado?",
+      "No en esta figura; el deber especial es relevante."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281",
+    "title": "Denegación de auxilio",
+    "concept": "Omitir asistencia debida cuando puede prestarse sin riesgo personal.",
+    "penalty": "1 mes a 1 año de reclusión.",
+    "group": 0,
+    "extra": [
+      "Necesidad de asistencia, posibilidad sin riesgo personal y omisión de auxilio o de pedir ayuda.",
+      "Dolo de omitir.",
+      "Omisión propia.",
+      "¿Exige que el sujeto se exponga a peligro?",
+      "No; el deber se establece cuando puede actuar sin riesgo personal."
+    ],
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Bis",
+    "title": "Trata de personas",
+    "concept": "Conducta típica con finalidad de explotación; tutela de dignidad y libertad.",
+    "penalty": "10–15 años; agravantes.",
+    "group": 0,
+    "extra": [
+      "Conductas típicas y finalidad de explotación conforme a la ley.",
+      "Dolo y finalidad especial de explotación.",
+      "Pluriofensivo, de finalidad especial.",
+      "¿Cómo se diferencia de tráfico de personas?",
+      "La trata exige finalidad de explotación; el tráfico tiene otra estructura y finalidad legal."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Ter",
+    "title": "Tráfico de migrantes",
+    "concept": "Figura histórica. Contrastar Ley 263 y artículo 321 Bis.",
+    "penalty": "No memorizar la pena histórica como vigente.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Quater",
+    "title": "Pornografía y espectáculos obscenos con menores",
+    "concept": "Figura histórica de protección de menores. Contrastar leyes 263 y 1636.",
+    "penalty": "Verificar vigencia y régimen sustitutorio.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Quinquies",
+    "title": "Racismo",
+    "concept": "Restricción ilegal de derechos por motivos raciales o étnicos.",
+    "penalty": "3–7 años.",
+    "group": 0,
+    "extra": [
+      "Restricción de derechos por motivos raciales o étnicos tipificados.",
+      "Dolo y motivo discriminatorio.",
+      "Delito contra la dignidad e igualdad.",
+      "¿Cualquier desacuerdo es racismo penal?",
+      "No; deben concurrir los elementos legales de restricción y motivo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Sexies",
+    "title": "Discriminación",
+    "concept": "Restricción arbitraria de derechos por motivos discriminatorios.",
+    "penalty": "1–5 años.",
+    "group": 0,
+    "extra": [
+      "Restricción arbitraria de derechos y motivo discriminatorio previsto en la ley.",
+      "Dolo y motivo discriminatorio.",
+      "Delito contra la igualdad y dignidad.",
+      "¿Toda diferencia de trato es discriminación penal?",
+      "No; debe acreditarse el motivo y la restricción arbitraria típica."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Septies",
+    "title": "Difusión e incitación al racismo o discriminación",
+    "concept": "Promoción de ideas discriminatorias o incitación prohibida por ley.",
+    "penalty": "1–5 años.",
+    "group": 0,
+    "extra": [
+      "Difusión o incitación discriminatoria conforme al alcance legal.",
+      "Dolo.",
+      "Delito contra la dignidad e igualdad.",
+      "¿Es idéntico al delito de discriminación?",
+      "No; se diferencia la incitación o difusión de la restricción arbitraria de derechos."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Octies",
+    "title": "Organizaciones racistas o discriminatorias",
+    "concept": "Participación en organizaciones que promueven o justifican racismo o discriminación.",
+    "penalty": "1–4 años.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "281 Nonies",
+    "title": "Insultos y agresiones verbales racistas o discriminatorias",
+    "concept": "Ofensa verbal motivada por discriminación.",
+    "penalty": "Trabajo de 40 días–18 meses y multa 40–150 días.",
+    "group": 0,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "282",
+    "title": "Difamación",
+    "concept": "Divulgación pública, tendenciosa y repetida que afecta la reputación.",
+    "penalty": "Trabajo de 1 mes–1 año o multa de 20–240 días.",
+    "group": 1,
+    "extra": [
+      "Divulgación pública, tendenciosa y repetida de hechos aptos para afectar la reputación.",
+      "Dolo.",
+      "Delito contra el honor; aptitud lesiva.",
+      "¿Toda crítica es difamación?",
+      "No; la norma exige elementos específicos de divulgación."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "283",
+    "title": "Calumnia",
+    "concept": "Atribuir falsamente un delito a otra persona.",
+    "penalty": "6 meses–3 años y multa de 100–300 días.",
+    "group": 1,
+    "extra": [
+      "Falsa atribución de un delito a otra persona.",
+      "Dolo respecto de la imputación falsa.",
+      "Delito contra el honor.",
+      "¿Qué la diferencia de la injuria?",
+      "La falsa atribución de un delito."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "284",
+    "title": "Ofensa a la memoria de difuntos",
+    "concept": "Difamación o calumnia contra la memoria de una persona fallecida.",
+    "penalty": "Penas de 282 o 283 según conducta.",
+    "group": 1,
+    "extra": [
+      "Afectación de la memoria de una persona fallecida mediante las figuras a las que remite la ley.",
+      "Dolo.",
+      "Tipo de remisión a difamación y calumnia.",
+      "¿Tiene pena independiente?",
+      "Remite a la sanción de la modalidad correspondiente."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "285",
+    "title": "Propalación de ofensas",
+    "concept": "Reproducir ofensas previstas en artículos anteriores.",
+    "penalty": "Pena del delito reproducido.",
+    "group": 1,
+    "extra": [
+      "Reproducción o difusión de las ofensas legalmente contempladas.",
+      "Dolo.",
+      "Tipo dependiente de las figuras anteriores.",
+      "¿Se limita al autor original de la ofensa?",
+      "No; contempla la propalación conforme a sus requisitos."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "286",
+    "title": "Excepción de verdad",
+    "concept": "Prueba de verdad en supuestos legalmente permitidos; no es un delito autónomo.",
+    "penalty": "Exención cuando procede.",
+    "group": 1,
+    "extra": [
+      "Acreditación de verdad en los supuestos autorizados.",
+      "No es delito autónomo.",
+      "Regla de exención de punibilidad.",
+      "¿La prueba de verdad se admite sin límites?",
+      "No; debe ajustarse a los casos legales."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "287",
+    "title": "Injuria",
+    "concept": "Ofensa directa a dignidad o decoro.",
+    "penalty": "Trabajo de 1 mes–1 año y multa de 30–100 días.",
+    "group": 1,
+    "extra": [
+      "Ofensa directa a dignidad o decoro de otra persona.",
+      "Dolo.",
+      "Delito contra el honor.",
+      "¿Exige atribuir un delito?",
+      "No, ese elemento distingue la calumnia."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "288",
+    "title": "Interdicción de la prueba",
+    "concept": "Limita la prueba de verdad a supuestos del 286.",
+    "penalty": "Regla complementaria.",
+    "group": 1,
+    "extra": [
+      "Limitación de la admisibilidad de la prueba de verdad.",
+      "No corresponde.",
+      "Regla complementaria.",
+      "¿Con qué artículo se relaciona?",
+      "Con el 286."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "289",
+    "title": "Retractación",
+    "concept": "Exención conforme a condiciones legales de retractación.",
+    "penalty": "Exención cuando procede.",
+    "group": 1,
+    "extra": [
+      "Retractación en las condiciones establecidas legalmente.",
+      "No corresponde como tipo autónomo.",
+      "Regla de exención.",
+      "¿Basta cualquier disculpa privada?",
+      "No necesariamente; deben cumplirse las condiciones del artículo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "290",
+    "title": "Ofensas recíprocas",
+    "concept": "Ofensas mutuas; facultad judicial de eximir.",
+    "penalty": "Posible exención de una o ambas partes.",
+    "group": 1,
+    "extra": [
+      "Ofensas recíprocas y decisión judicial.",
+      "No corresponde como tipo autónomo.",
+      "Facultad judicial de exención.",
+      "¿La exención es automática?",
+      "No, corresponde al juez decidir."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "291",
+    "title": "Reducción a esclavitud o estado análogo",
+    "concept": "Someter a otra persona a condición de esclavitud o equivalente.",
+    "penalty": "2–8 años.",
+    "group": 2,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "292",
+    "title": "Privación de libertad",
+    "concept": "Restricción ilegítima de libertad personal. Delito permanente.",
+    "penalty": "6 meses–2 años y multa 30–100 días; agravantes.",
+    "group": 2,
+    "extra": [
+      "Restricción ilegítima de la libertad personal.",
+      "Dolo.",
+      "Común, permanente mientras dure la privación.",
+      "¿Por qué es permanente?",
+      "Porque la situación antijurídica subsiste mientras continúa la restricción."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "292 Bis",
+    "title": "Desaparición forzada de personas",
+    "concept": "Privación de libertad vinculada al Estado y ausencia de información, con afectación de garantías.",
+    "penalty": "5–15 años; agravantes.",
+    "group": 2,
+    "extra": [
+      "Vinculación estatal, privación de libertad y afectación de garantías por falta de información.",
+      "Dolo.",
+      "Delito contra libertad y garantías; de carácter permanente según sus elementos.",
+      "¿Es equivalente a toda privación de libertad?",
+      "No; exige la vinculación estatal y los demás elementos especiales."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "293",
+    "title": "Amenazas",
+    "concept": "Intimidación grave capaz de alarmar o amedrentar.",
+    "penalty": "Trabajo de 1 mes–1 año y multa hasta 60 días; agravantes.",
+    "group": 2,
+    "extra": [
+      "Intimidación grave jurídicamente relevante.",
+      "Dolo.",
+      "Delito contra la libertad psíquica.",
+      "¿Qué diferencia existe con la coacción?",
+      "La amenaza intimida; la coacción impone hacer, omitir o tolerar algo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "294",
+    "title": "Coacción",
+    "concept": "Imposición ilegítima de una conducta a otra persona.",
+    "penalty": "6 meses–2 años; agravado 1–4 años.",
+    "group": 2,
+    "extra": [
+      "Imposición ilegítima de una conducta por medios tipificados.",
+      "Dolo.",
+      "Delito contra la autodeterminación.",
+      "¿Qué protege?",
+      "La libertad de decidir y actuar."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "295",
+    "title": "Vejaciones y torturas",
+    "concept": "Abuso de función pública respecto de personas detenidas. Tipo especial.",
+    "penalty": "Vejaciones: 6 meses–2 años; torturas: 2–4 años; agravantes.",
+    "group": 2,
+    "extra": [
+      "Condición funcional del autor y abuso respecto de una persona detenida.",
+      "Dolo.",
+      "Delito especial propio.",
+      "¿Qué cualidad del sujeto activo importa?",
+      "La condición de funcionario en el supuesto previsto."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "296",
+    "title": "Delitos contra la libertad de prensa",
+    "concept": "Impedimento ilícito de la libertad de expresión o difusión.",
+    "penalty": "6 meses–3 años y multa 30–200 días.",
+    "group": 2,
+    "extra": [
+      "Afectación ilegítima de la libertad de prensa conforme al tipo.",
+      "Dolo.",
+      "Delito contra la libertad de expresión.",
+      "¿Qué interés constitucional protege?",
+      "La libertad de expresión y difusión."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "297",
+    "title": "Atentados contra la libertad de enseñanza",
+    "concept": "Impedimento ilegítimo del ejercicio de la enseñanza.",
+    "penalty": "6 meses–3 años y multa 30–100 días.",
+    "group": 2,
+    "extra": [
+      "Afectación ilegítima del ejercicio de la enseñanza.",
+      "Dolo.",
+      "Delito contra la libertad de enseñanza.",
+      "¿Todo desacuerdo educativo es delito?",
+      "No; es necesaria una conducta típica."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "298",
+    "title": "Allanamiento de domicilio",
+    "concept": "Ingreso o permanencia ilegítima en ámbito domiciliario protegido.",
+    "penalty": "3 meses–2 años y multa 30–100 días; agravantes.",
+    "group": 2,
+    "extra": [
+      "Ingreso o permanencia arbitraria en recinto protegido.",
+      "Dolo.",
+      "Delito contra la inviolabilidad domiciliaria.",
+      "¿Qué diferencia al 299?",
+      "La cualidad funcional del autor y el abuso o incumplimiento de formalidades."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "299",
+    "title": "Por funcionario público",
+    "concept": "Allanamiento cometido abusando de función pública. Sujeto especial.",
+    "penalty": "1–4 años.",
+    "group": 2,
+    "extra": [
+      "Allanamiento cometido abusando de funciones públicas o sin formalidades legales.",
+      "Dolo.",
+      "Especial propio.",
+      "¿Cuál es el elemento especial?",
+      "La condición de funcionario o agente de autoridad."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "300",
+    "title": "Violación de correspondencia y papeles privados",
+    "concept": "Interferencia ilícita en comunicaciones o documentos privados.",
+    "penalty": "3 meses–1 año o multa 60–240 días; agravación por divulgación.",
+    "group": 2,
+    "extra": [
+      "Interferencia no autorizada en comunicaciones o documentos protegidos.",
+      "Dolo.",
+      "Delito contra la inviolabilidad de las comunicaciones.",
+      "¿Qué diferencia existe respecto al secreto profesional?",
+      "El 302 exige que el secreto haya sido conocido por razón de una actividad profesional o similar."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "301",
+    "title": "Violación de secretos en correspondencia no destinada a publicidad",
+    "concept": "Divulgación no autorizada con posibilidad de perjuicio.",
+    "penalty": "3 meses–1 año.",
+    "group": 2,
+    "extra": [
+      "Divulgación no autorizada de comunicación privada y posibilidad de perjuicio.",
+      "Dolo.",
+      "Delito contra la reserva de comunicaciones.",
+      "¿Qué condición distingue esta figura?",
+      "La comunicación no destinada a publicidad y el perjuicio potencial exigido."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "302",
+    "title": "Revelación de secreto profesional",
+    "concept": "Revelar o utilizar injustificadamente información reservada conocida por profesión u oficio.",
+    "penalty": "3 meses–1 año y multa 30–100 días.",
+    "group": 2,
+    "extra": [
+      "Secreto conocido por profesión, oficio o empleo; revelación o uso injustificado y perjuicio.",
+      "Dolo.",
+      "Especial por acceso profesional a información reservada.",
+      "¿Toda divulgación configura delito?",
+      "No; deben verificarse reserva, ausencia de justificación y perjuicio."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "303",
+    "title": "Atentados contra la libertad de trabajo",
+    "concept": "Impedir u obstaculizar actividad laboral lícita.",
+    "penalty": "1–3 años.",
+    "group": 2,
+    "extra": [
+      "Obstaculización ilegítima de actividad de trabajo lícita.",
+      "Dolo.",
+      "Delito contra la libertad laboral.",
+      "¿Qué bien jurídico protege?",
+      "La libertad de trabajo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "304",
+    "title": "Monopolio de trabajo",
+    "concept": "Monopolio ilícito de actividad laboral, comercial o industrial.",
+    "penalty": "1–3 años y multa 30–60 días.",
+    "group": 2,
+    "extra": [
+      "Conducta monopólica tipificada respecto de actividad lícita.",
+      "Dolo.",
+      "Delito contra la libertad de trabajo.",
+      "¿Toda posición económica dominante satisface el tipo?",
+      "No; es necesario acreditar los elementos legales concretos."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "305",
+    "title": "Conducta culposa",
+    "concept": "Funcionario que permite por culpa conductas de los arts. 303 y 304.",
+    "penalty": "3 meses–2 años.",
+    "group": 2,
+    "extra": [
+      "Funcionario que por culpa permite las conductas de los arts. 303 o 304.",
+      "Culpa.",
+      "Especial propio, culposo.",
+      "¿Es una modalidad dolosa?",
+      "No, sanciona expresamente la culpa."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "306",
+    "title": "Violencias o amenazas por obreros y empleados",
+    "concept": "Coacción laboral en relación con huelga o boicot, según tipo.",
+    "penalty": "3 meses–2 años.",
+    "group": 2,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "307",
+    "title": "Coacciones por patrón, empresario o empleado",
+    "concept": "Imposición ilegítima de conductas laborales o asociativas.",
+    "penalty": "3 meses–2 años; agravado hasta 3 años.",
+    "group": 2,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "308",
+    "title": "Violación",
+    "concept": "Delito contra autonomía sexual que requiere los elementos del acceso carnal no consentido previstos en la ley.",
+    "penalty": "15–20 años.",
+    "group": 3,
+    "extra": [
+      "Conducta sexual no consentida conforme a la definición legal.",
+      "Dolo.",
+      "Delito contra la libertad e integridad sexual.",
+      "¿Qué debe analizarse jurídicamente?",
+      "La ausencia de consentimiento válido y los elementos del tipo, sin presunciones indebidas."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "308 Bis",
+    "title": "Violación de infante, niña, niño o adolescente",
+    "concept": "Tipo especial de protección por edad de la víctima: menor de 14 años; revisar excepción legal.",
+    "penalty": "20–25 años; agravantes.",
+    "group": 3,
+    "extra": [
+      "Protección reforzada por edad y demás requisitos legales.",
+      "Dolo respecto de los elementos típicos.",
+      "Tipo especial por edad de la víctima.",
+      "¿Cuál es su diferencia con el 308?",
+      "La edad legalmente protegida y las reglas especiales del artículo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "308 Ter",
+    "title": "Violación en estado de inconsciencia",
+    "concept": "Derogado por Ley 348.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "309",
+    "title": "Estupro",
+    "concept": "Tipo sexual que exige seducción o engaño y la edad legal específica de la víctima.",
+    "penalty": "2–6 años.",
+    "group": 3,
+    "extra": [
+      "Edad legalmente delimitada y seducción o engaño previstos por la norma.",
+      "Dolo.",
+      "Tipo especial por edad.",
+      "¿Qué elementos lo distinguen?",
+      "La edad de la víctima y la modalidad de seducción o engaño."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "310",
+    "title": "Agravantes",
+    "concept": "Regla de incremento para delitos sexuales contemplados por la norma.",
+    "penalty": "Aumento de 5 años y reglas especiales.",
+    "group": 3,
+    "extra": [
+      "Circunstancia agravante aplicable al delito base conforme a la remisión legal.",
+      "Se analiza con el tipo base.",
+      "Regla de agravación.",
+      "¿Es un delito autónomo?",
+      "No; modifica la sanción del delito al que se aplica."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "311",
+    "title": "Sustitución de persona",
+    "concept": "Derogado por Ley 2033.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312",
+    "title": "Abuso sexual",
+    "concept": "Actos sexuales abusivos sin acceso carnal, conforme al tipo.",
+    "penalty": "6–10 años; víctima menor de edad: 10–15 años.",
+    "group": 3,
+    "extra": [
+      "Conducta abusiva de índole sexual en las circunstancias legales.",
+      "Dolo.",
+      "Delito contra la integridad sexual.",
+      "¿Qué debe identificarse para distinguirlo del 308?",
+      "La modalidad típica definida por la ley, que es distinta de la violación."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312 Bis",
+    "title": "Actos sexuales abusivos",
+    "concept": "Tipo que protege la autonomía sexual dentro de relaciones inicialmente consentidas.",
+    "penalty": "4–6 años; agravantes.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312 Ter",
+    "title": "Padecimientos sexuales",
+    "concept": "Violencia sexual en contexto de ataque generalizado o sistemático contra población.",
+    "penalty": "15–30 años.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312 Quater",
+    "title": "Acoso sexual",
+    "concept": "Abuso de posición de poder o jerarquía en conducta sexual no consentida.",
+    "penalty": "4–8 años; agravantes.",
+    "group": 3,
+    "extra": [
+      "Abuso de posición de poder o jerarquía y conducta no consentida tipificada.",
+      "Dolo.",
+      "Especial por situación de poder.",
+      "¿Basta una relación laboral?",
+      "No; debe concurrir el abuso de poder y la conducta típica."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312 Quinquies",
+    "title": "Contacto con menores con fines sexuales en medios digitales",
+    "concept": "Tipo de protección de menores frente a conductas de captación sexual digital. Ley 1636.",
+    "penalty": "3–6 años; agravantes según Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "312 Sexies",
+    "title": "Abuso sexual de menores en medios digitales",
+    "concept": "Protección penal de la integridad sexual de menores en entornos digitales. Ley 1636.",
+    "penalty": "4–8 años; agravantes según Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "313",
+    "title": "Rapto",
+    "concept": "Tipo especial de afectación de libertad con finalidad sexual ilícita.",
+    "penalty": "4–8 años; agravantes.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "314",
+    "title": "Rapto impropio",
+    "concept": "Derogado por Ley 348.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "315",
+    "title": "Con mira matrimonial",
+    "concept": "Derogado por Ley 348.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "316",
+    "title": "Atenuación",
+    "concept": "Derogado por Ley 348.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "317",
+    "title": "Disposición común",
+    "concept": "Derogado por Ley 348.",
+    "penalty": "Sin pena autónoma.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "318",
+    "title": "Corrupción de menores",
+    "concept": "Protección del desarrollo y la integridad sexual de menores.",
+    "penalty": "1–5 años.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "318 Bis",
+    "title": "Exposición a contenido sexual a menores",
+    "concept": "Protección frente a exposición sexual ilícita en entornos digitales. Ley 1636.",
+    "penalty": "3–6 años; agravantes según Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "319",
+    "title": "Corrupción agravada",
+    "concept": "Tipo calificado del art. 318.",
+    "penalty": "1–6 años.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "320",
+    "title": "Corrupción de mayores",
+    "concept": "Figura legal de protección de personas adultas en supuestos específicos.",
+    "penalty": "3 meses–2 años; agravantes.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "321",
+    "title": "Proxenetismo",
+    "concept": "Explotación sexual en las condiciones tipificadas.",
+    "penalty": "10–15 años; agravantes.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "321 Bis",
+    "title": "Tráfico de personas",
+    "concept": "Desplazamiento ilícito con finalidad de beneficio, según tipo legal.",
+    "penalty": "5–10 años internacional; 4–7 años interno.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "321 Ter",
+    "title": "Revelación de identidad de víctimas, testigos o denunciantes",
+    "concept": "Divulgación no autorizada de identidad protegida por servidor público.",
+    "penalty": "3–8 años.",
+    "group": 3,
+    "extra": [
+      "Identidad legalmente protegida, revelación no autorizada y calidad de servidor público.",
+      "Dolo.",
+      "Especial propio.",
+      "¿Qué intereses protege?",
+      "La seguridad, privacidad y protección de las personas involucradas en el proceso."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "322",
+    "title": "Violencia sexual comercial",
+    "concept": "Explotación sexual comercial de niñas, niños o adolescentes.",
+    "penalty": "8–12 años; agravantes.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "323",
+    "title": "Actos obscenos",
+    "concept": "Tipo relativo a actos obscenos expuestos al público.",
+    "penalty": "3 meses–2 años.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "323 Bis",
+    "title": "Pornografía",
+    "concept": "Tipo reformado por Ley 1636; protección frente a material sexual ilícito.",
+    "penalty": "Consultar texto reformado de Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "323 Ter",
+    "title": "Producción de material de abuso sexual de menores",
+    "concept": "Protección penal frente a producción de material de abuso infantil. Ley 1636.",
+    "penalty": "Consultar Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "323 Quater",
+    "title": "Posesión o comercialización de material de abuso sexual de menores",
+    "concept": "Protección penal frente a material de abuso infantil. Ley 1636.",
+    "penalty": "Consultar modalidades de Ley 1636.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "324",
+    "title": "Publicaciones y espectáculos obscenos",
+    "concept": "Declarado inconstitucional por SC 0034/2006.",
+    "penalty": "Sin sanción autónoma aplicable.",
+    "group": 3,
+    "extra": null,
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "325",
+    "title": "Disposición común",
+    "concept": "Consecuencias especiales cuando autor ejerce función de custodia o tutela.",
+    "penalty": "Pérdida de derechos, cargos o funciones según ley.",
+    "group": 3,
+    "extra": [
+      "Condición de guarda o tutela y consecuencias accesorias previstas.",
+      "Se analiza con el delito base.",
+      "Disposición común, no delito independiente.",
+      "¿Es una sanción autónoma de prisión?",
+      "No; contempla consecuencias adicionales según el caso."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "326",
+    "title": "Hurto",
+    "concept": "Apoderamiento ilegítimo de cosa mueble ajena. Delito patrimonial.",
+    "penalty": "1 mes–3 años; especialmente grave 3 meses–5 años.",
+    "group": 4,
+    "extra": [
+      "Apoderamiento ilegítimo de bien mueble ajeno.",
+      "Dolo.",
+      "Común; delito patrimonial.",
+      "¿Qué lo diferencia del robo?",
+      "No concurren los medios típicos que caracterizan el robo."
+    ],
+    "verified": false,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-326/"
+  },
+  {
+    "id": "326 Bis",
+    "title": "Hurto de minerales",
+    "concept": "Tipo especial por objeto material mineral.",
+    "penalty": "2–4 años; agravado 3–5 años.",
+    "group": 4,
+    "extra": [
+      "Bien mineral en el estado descrito por la ley y apoderamiento ilegítimo.",
+      "Dolo.",
+      "Tipo especial por objeto material.",
+      "¿Qué lo diferencia del hurto común?",
+      "La naturaleza mineral del objeto y el régimen especial."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "327",
+    "title": "De cosa común",
+    "concept": "Sustracción ilegítima de bien común por condómino, coheredero o socio.",
+    "penalty": "1–6 meses.",
+    "group": 4,
+    "extra": [
+      "Bien común y calidad de condómino, coheredero o socio.",
+      "Dolo.",
+      "Especial por relación con el bien.",
+      "¿El bien es totalmente ajeno?",
+      "No; es un bien común, con derechos de otras personas."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "328",
+    "title": "De uso",
+    "concept": "Uso temporal ilegítimo de cosa ajena sin intención de apropiación definitiva.",
+    "penalty": "Trabajo de 1–6 meses.",
+    "group": 4,
+    "extra": [
+      "Uso ilegítimo temporal en las condiciones legales.",
+      "Dolo de uso, no apropiación definitiva.",
+      "Tipo especial de hurto.",
+      "¿Qué lo diferencia del hurto básico?",
+      "La finalidad temporal y los requisitos legales."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "329",
+    "title": "Hurto de posesión",
+    "concept": "Propietario que sustrae bien de poseedor legítimo y causa perjuicio.",
+    "penalty": "Trabajo de 1–6 meses.",
+    "group": 4,
+    "extra": [
+      "Bien propio en posesión legítima de otra persona y perjuicio.",
+      "Dolo.",
+      "Especial por titularidad del bien.",
+      "¿El dueño puede ser autor?",
+      "Sí; la norma protege la posesión legítima ajena."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "330",
+    "title": "Sustracción de energía",
+    "concept": "Aprovechamiento ilegítimo de energía con valor económico.",
+    "penalty": "Multa 30–100 días.",
+    "group": 4,
+    "extra": [
+      "Energía con relevancia económica y aprovechamiento ilegítimo.",
+      "Dolo.",
+      "Delito patrimonial especial por su objeto.",
+      "¿Qué lo distingue del hurto de un bien mueble?",
+      "El objeto específico es la energía."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "331",
+    "title": "Robo",
+    "concept": "Apoderamiento ilegítimo con fuerza, violencia o intimidación, según norma.",
+    "penalty": "1–5 años.",
+    "group": 4,
+    "extra": [
+      "Apoderamiento ilegítimo de bien mueble ajeno y concurrencia de medios típicos del robo.",
+      "Dolo.",
+      "Común, patrimonial; puede afectar otros bienes jurídicos.",
+      "¿Qué debe probarse además del apoderamiento?",
+      "La concurrencia de los medios típicos del art. 331."
+    ],
+    "verified": false,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-331/"
+  },
+  {
+    "id": "331 Bis",
+    "title": "Robo de minerales",
+    "concept": "Tipo especial de robo por objeto material mineral.",
+    "penalty": "3–6 años.",
+    "group": 4,
+    "extra": [
+      "Elementos del robo y objeto material mineral legalmente previsto.",
+      "Dolo.",
+      "Tipo especial por objeto material.",
+      "¿Se trata de cualquier robo?",
+      "No, exige el objeto material específico."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "332",
+    "title": "Robo agravado",
+    "concept": "Tipo de robo con circunstancia calificante legal.",
+    "penalty": "3–10 años.",
+    "group": 4,
+    "extra": [
+      "Robo y alguna agravante expresamente prevista.",
+      "Dolo y conocimiento de los elementos pertinentes.",
+      "Tipo calificado.",
+      "¿Se agrava por cualquier circunstancia?",
+      "No; debe estar contemplada en la ley."
+    ],
+    "verified": false,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-332/"
+  },
+  {
+    "id": "332 Bis",
+    "title": "Robo agravado de minerales",
+    "concept": "Robo de minerales con agravante legal.",
+    "penalty": "6–10 años.",
+    "group": 4,
+    "extra": [
+      "Tipo especial de robo de minerales y circunstancia agravante legal.",
+      "Dolo y conocimiento de los elementos.",
+      "Tipo calificado.",
+      "¿Basta la naturaleza mineral para agravar?",
+      "No; se necesita la agravante legal."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "332 Ter",
+    "title": "Receptación de minerales",
+    "concept": "Conducta posterior de receptación de minerales provenientes de delitos de sustracción.",
+    "penalty": "Consultar modalidades y decomiso de Ley 1093.",
+    "group": 4,
+    "extra": [
+      "Procedencia delictiva de los minerales y conducta posterior tipificada.",
+      "Conocimiento en los términos exigidos por la ley.",
+      "Figura autónoma de receptación.",
+      "¿Es idéntica a la sustracción original?",
+      "No; regula conductas posteriores diferentes."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "333",
+    "title": "Extorsión",
+    "concept": "Coacción dirigida a obtener ventaja económica indebida. Protege patrimonio y libertad.",
+    "penalty": "1–3 años.",
+    "group": 4,
+    "extra": [
+      "Coacción con finalidad de obtener una ventaja económica indebida.",
+      "Dolo y finalidad económica.",
+      "Pluriofensivo.",
+      "¿Qué bienes protege?",
+      "Patrimonio y libertad personal."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "334",
+    "title": "Secuestro",
+    "concept": "Privación de libertad con finalidad especial de rescate o ventaja indebida.",
+    "penalty": "5–15 años; agravantes.",
+    "group": 4,
+    "extra": [
+      "Privación de libertad con finalidad especial prevista por la norma.",
+      "Dolo y finalidad especial.",
+      "Pluriofensivo y permanente mientras subsista la privación.",
+      "¿Qué lo distingue de la privación de libertad simple?",
+      "La finalidad especial exigida por el 334."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "335",
+    "title": "Estafa",
+    "concept": "Engaño, error, disposición patrimonial, perjuicio y finalidad de beneficio indebido.",
+    "penalty": "1–5 años y multa 60–200 días.",
+    "group": 4,
+    "extra": [
+      "Engaño, error, disposición patrimonial, perjuicio y vínculo causal.",
+      "Dolo y finalidad de beneficio económico indebido.",
+      "Común, de resultado patrimonial.",
+      "¿Un incumplimiento contractual basta?",
+      "No; se requiere acreditar el engaño causal y los demás elementos del tipo."
+    ],
+    "verified": true,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-335/"
+  },
+  {
+    "id": "336",
+    "title": "Abuso de firma en blanco",
+    "concept": "Defraudación por abuso de firma en blanco con perjuicio.",
+    "penalty": "1–4 años y multa 60–150 días.",
+    "group": 4,
+    "extra": [
+      "Firma en blanco y utilización documental abusiva con perjuicio.",
+      "Dolo.",
+      "Defraudación patrimonial.",
+      "¿Qué la diferencia de la estafa genérica?",
+      "El elemento especial de abuso de firma en blanco."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "337",
+    "title": "Estelionato",
+    "concept": "Disposición fraudulenta de bienes bajo condiciones tipificadas de titularidad o gravamen.",
+    "penalty": "1–5 años.",
+    "group": 4,
+    "extra": [
+      "Disposición fraudulenta de bienes ajenos o sujetos a restricciones en las modalidades legales.",
+      "Dolo.",
+      "Defraudación especial.",
+      "¿Qué lo diferencia de la estafa?",
+      "La modalidad específica de disposición jurídica del bien."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "337 Bis",
+    "title": "Tráfico de tierras",
+    "concept": "Negociación ilegal de tierras en los supuestos de la norma.",
+    "penalty": "3–8 años; verificar modalidades.",
+    "group": 4,
+    "extra": [
+      "Objeto territorial protegido y conducta de disposición ilícita prevista.",
+      "Dolo.",
+      "Defraudación especial por objeto.",
+      "¿Todo conflicto civil sobre tierras es este delito?",
+      "No; debe demostrarse la conducta tipificada."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "338",
+    "title": "Fraude de seguro",
+    "concept": "Fraude dirigido a indemnización de seguro indebida.",
+    "penalty": "1–5 años; agravante por obtención del resultado.",
+    "group": 4,
+    "extra": [
+      "Relación de seguro, conducta fraudulenta y finalidad indemnizatoria indebida.",
+      "Dolo y finalidad especial.",
+      "Defraudación especial.",
+      "¿Toda discrepancia con la aseguradora es delito?",
+      "No; se requiere fraude penalmente relevante."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "339",
+    "title": "Destrucción de cosas propias para defraudar",
+    "concept": "Fraude patrimonial relativo a bienes propios y derechos de terceros.",
+    "penalty": "1–3 años.",
+    "group": 4,
+    "extra": [
+      "Bien propio, conducta fraudulenta y afectación de derechos ajenos.",
+      "Dolo y finalidad defraudatoria.",
+      "Defraudación especial.",
+      "¿La propiedad del bien excluye automáticamente el delito?",
+      "No; la norma protege también derechos patrimoniales de terceros."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "340",
+    "title": "Defraudación de servicios o alimentos",
+    "concept": "Obtención fraudulenta de prestaciones de pago inmediato.",
+    "penalty": "1–2 años de reclusión y multa de 30–100 días.",
+    "group": 4,
+    "extra": [
+      "Servicio de pago inmediato o consumo, requerimiento de pago y falta de abono penalmente imputable.",
+      "Dolo.",
+      "Defraudación especial.",
+      "¿Cualquier deuda configura delito?",
+      "No; debe tratarse de las condiciones expresamente tipificadas."
+    ],
+    "verified": true,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "341",
+    "title": "Defraudación con pretexto de remuneración a funcionarios públicos",
+    "concept": "Engaño patrimonial basado en supuesto pago a funcionario o autoridad.",
+    "penalty": "Trabajo de 1 mes–1 año.",
+    "group": 4,
+    "extra": [
+      "Engaño referido a supuesta remuneración de autoridad o funcionario.",
+      "Dolo.",
+      "Defraudación especial.",
+      "¿Equivale automáticamente al cohecho?",
+      "No; aquí se estudia una modalidad de defraudación."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "342",
+    "title": "Engaño a personas incapaces",
+    "concept": "Abuso de vulnerabilidad para inducir un acto jurídico perjudicial.",
+    "penalty": "2–6 años.",
+    "group": 4,
+    "extra": [
+      "Vulnerabilidad legalmente relevante, inducción y acto perjudicial.",
+      "Dolo.",
+      "Defraudación especial por condiciones de la víctima.",
+      "¿Basta una mala decisión económica?",
+      "No; deben concurrir los elementos del tipo."
+    ],
+    "verified": false,
+    "checkedNow": false,
+    "source": "https://leyteca.com/bo/codigo-penal/"
+  },
+  {
+    "id": "343",
+    "title": "Quiebra",
+    "concept": "Quiebra comercial fraudulenta o culpable conforme a legislación comercial. Sujeto especial.",
+    "penalty": "2–6 años; culpable con disminución legal.",
+    "group": 4,
+    "extra": [
+      "Comerciante y quiebra declarada fraudulenta según normativa comercial.",
+      "Dolo en la modalidad fraudulenta; modalidad culpable separada.",
+      "Especial propio.",
+      "¿Quién puede ser autor en el 343?",
+      "Un comerciante; la declaración y el régimen comercial son relevantes."
+    ],
+    "verified": false,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-343/"
+  },
+  {
+    "id": "344",
+    "title": "Alzamiento de bienes o falencia civil",
+    "concept": "Fraude patrimonial de persona no comerciante contra derechos de acreedores.",
+    "penalty": "2–6 años de privación de libertad.",
+    "group": 4,
+    "extra": [
+      "Sujeto no comerciante y fraude patrimonial orientado a perjudicar acreedores.",
+      "Dolo y propósito especial de perjudicar acreedores.",
+      "Especial por condición del autor; finalidad específica.",
+      "¿Qué diferencia al 344 del 343?",
+      "La condición de no comerciante frente al comerciante y los demás requisitos de cada figura."
+    ],
+    "verified": true,
+    "checkedNow": true,
+    "source": "https://leyteca.com/bo/codigo-penal/articulo-344/"
+  }
+]
